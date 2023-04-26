@@ -13,33 +13,33 @@ Trough six topics we will learn how to design and create your own next generatio
 
 A quick showcase of the features developed:
 
-* Dynamic interest management that allows for an estimated 2000+ players:
+* Dynamic interest management that allows for an estimated 200 players:
 
-![](https://github.com/jpetanjek/NextGenNetGames/blob/master/Documentation/GifShowcase/DynamicInterestManagement.gif)
+![](https://github.com/jpetanjek/NextGenNetGames/blob/main/Documentation/GifShowcase/DynamicInterestManagement.gif)
 
 * AI offloading to another server, while still allowing for possession:
 
-![](https://github.com/jpetanjek/NextGenNetGames/blob/master/Documentation/GifShowcase/Takeover.gif)
+![](https://github.com/jpetanjek/NextGenNetGames/blob/main/Documentation/GifShowcase/Takeover.gif)
 
 * Networked PhysX vehicles using INetworkPredictionInterface:
 
-![](https://github.com/jpetanjek/NextGenNetGames/blob/master/Documentation/GifShowcase/NetworkedVehicles.gif)
+![](https://github.com/jpetanjek/NextGenNetGames/blob/main/Documentation/GifShowcase/NetworkedVehicles.gif)
 
 * Custom physics for more stable dynamic objects:
 
-![](https://github.com/jpetanjek/NextGenNetGames/blob/master/Documentation/GifShowcase/CustomPhysics.gif)
+![](https://github.com/jpetanjek/NextGenNetGames/blob/main/Documentation/GifShowcase/CustomPhysics.gif)
 
 * Deformable terrain and destructible objects:
 
-![](https://github.com/jpetanjek/NextGenNetGames/blob/master/Documentation/GifShowcase/Destruction.gif)
+![](https://github.com/jpetanjek/NextGenNetGames/blob/main/Documentation/GifShowcase/Destruction.gif)
 
 * Buildable objects:
 
-![](https://github.com/jpetanjek/NextGenNetGames/blob/master/Documentation/GifShowcase/Buildable.gif)
+![](https://github.com/jpetanjek/NextGenNetGames/blob/main/Documentation/GifShowcase/Buildable.gif)
 
 * Ballistics
 
-![](https://github.com/jpetanjek/NextGenNetGames/blob/master/Documentation/GifShowcase/Ballistics.gif)
+![](https://github.com/jpetanjek/NextGenNetGames/blob/main/Documentation/GifShowcase/Ballistics.gif)
 
 Please refer to the [Setup instructions and dependencies](https://github.com/jpetanjek/NextGenNetGames/wiki/Setup-instructions-and-dependencies) for a setup guide, as this project cannot run without these.
 
