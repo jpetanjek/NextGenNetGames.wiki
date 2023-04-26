@@ -41,8 +41,6 @@ A quick showcase of the features developed:
 
 ![](https://github.com/jpetanjek/NextGenNetGames/blob/main/Documentation/GifShowcase/Ballistics.gif)
 
-Please refer to the [Setup instructions and dependencies](https://github.com/jpetanjek/NextGenNetGames/wiki/Setup-instructions-and-dependencies) for a setup guide, as this project cannot run without these.
-
 This is a translation my Master Thesis "Creating a first-person action game in Unreal Engine", which is available in its draft form [in the documentation](https://github.com/jpetanjek/NextGenNetGames/blob/master/Documentation/Izrada%20akcijske%20igre%20iz%20prvog%20lica%20u%20Unreal%20Engine%20Josip%20Petanjek.pdf).
 
 
